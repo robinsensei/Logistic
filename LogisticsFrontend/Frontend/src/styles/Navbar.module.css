@@ -1,0 +1,108 @@
+.navbar {
+  width: 100%;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #22223b;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+  margin: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border-bottom: 3.5px solid rgba(0, 0, 0, 0.2);
+}
+.active {
+  color: #1976d2;
+  font-weight: bold;
+  border-bottom: 2px solid #1976d2;
+  background: rgba(25, 118, 210, 0.08);
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #0070f3;
+  letter-spacing: 1px;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.navLinks a {
+  transition: color 0.2s, border-bottom 0.2s;
+  color: #222;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-bottom: 2px solid transparent;
+}
+
+.navLinks a.active {
+  color: #0070f3;
+  border-bottom: 2px solid #0070f3;
+  font-weight: bold;
+}
+
+.navLinks li a:hover {
+  color: #0070f3;
+  background: rgba(255,255,255,0.3);
+}
+
+.signIn {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 4rem;
+}
+
+.logoButton {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.logoImage {
+  height: 60px;
+  width: auto;
+  vertical-align: middle;
+}
+
+.navButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-family: 'Anton', sans-serif;
+  font-weight: bolder;
+  color: white;
+  -webkit-text-stroke: 1.5px black;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.signInButton {
+  background: #fff;
+  color: #0070f3;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.signOutButton {
+  background: #fff;
+  color: #dc3545;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}

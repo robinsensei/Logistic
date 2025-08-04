@@ -1,0 +1,118 @@
+.pageContainer {
+  background-color: #eef1f5;
+  background-image:
+    radial-gradient(circle at 1px 1px, #d1d5db 1px, transparent 0),
+    radial-gradient(circle at 15px 15px, #d1d5db 1px, transparent 0);
+  background-size: 30px 30px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.mainContentWrapper {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px; 
+  align-items: flex-start;
+
+  animation: fadeIn 0.7s ease-out forwards;
+}
+
+.contentCard {
+  background: #ffffff;
+  padding: 2rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  flex: 2; 
+  position: relative;
+  z-index: 2;
+}
+
+.header {
+  text-align: center;
+  color: #1a202c;
+  margin-bottom: 2.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.landmarksCard {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  flex: 1; 
+  position: relative;
+  z-index: 2;
+  align-self: stretch;
+}
+
+.landmarksHeader {
+  color: #1a202c;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.landmarksList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.landmarkItem {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e2e8f0;
+  color: #4a5568;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.landmarkItem:last-child {
+  border-bottom: none;
+}
+
+.landmarkItem::before {
+  content: '📍';
+  font-size: 1rem;
+}
+
+.pageContainer::before,
+.pageContainer::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  border-radius: 50%;
+  filter: blur(100px);
+}
+
+.pageContainer::before {
+  width: 400px;
+  height: 400px;
+  background: #00bbfa; 
+  top: -150px;
+  left: -150px;
+  opacity: 25%;
+}
+
+.pageContainer::after {
+  width: 500px;
+  height: 500px;
+  background: #ff0037;
+  bottom: -200px;
+  right: -150px;
+  opacity: 25%;
+}

@@ -1,0 +1,47 @@
+.dashboardRoot {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+
+.sidebar {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 240px;
+  height: calc(100vh - 60px);
+  z-index: 99;
+
+}
+
+
+.dashboardContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+.mainContent {
+  margin-left: 240px;  
+  margin-top: 40px;    
+  padding: 2rem;
+  background: #fff;
+  min-height: calc(100vh - 60px);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+}

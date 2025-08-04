@@ -1,0 +1,178 @@
+.pageContainer {
+  min-height: 100vh;
+  padding: 8rem 2rem 4rem; 
+  background-color: #f4f7f6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mainTitle {
+  font-size: 2.5rem;
+  color: #22223b;
+  margin-bottom: 0.5rem;
+  font-family: 'Anton', sans-serif;
+  text-align: center;
+}
+
+.subHeader {
+  font-size: 2rem;
+  color: #22223b;
+  margin-bottom: 1.5rem;
+  font-family: 'Anton', sans-serif;
+  text-align: center;
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1200px;
+  margin-bottom: 2.5rem;
+}
+
+.stepCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #0070f3;
+  display: flex;
+  flex-direction: column;
+}
+
+.infoCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2rem 3rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 900px;
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  color: #0070f3;
+  margin-top: 0;
+  margin-bottom: 0.2rem;
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+}
+
+.itemTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #22223b;
+  margin-bottom: 0.5rem;
+}
+
+.itemDescription {
+  font-size: 1rem;
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.point {
+  margin: 0 0 0.5rem 0;
+}
+
+.point:last-child {
+  margin-bottom: 0;
+}
+
+.tipList, .reminderList {
+    list-style: none;
+    padding-left: 1.5rem;
+}
+
+.tipItem, .reminderItem {
+    padding-left: 0.75rem;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+.pageContainer {
+
+  padding: 32px 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.flexContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  justify-content: center;
+  align-items: stretch; 
+  margin-top: 32px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+
+.infoCard {
+  flex: 1 1 320px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 24px;
+  min-width: 280px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+
+.stepsCard {
+  flex: 2 1 600px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 24px;
+  min-width: 320px;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  overflow-y: auto;
+
+  max-height: 100%;
+}
+
+
+.flexContainer > .infoCard,
+.flexContainer > .stepsCard {
+  height: 100%;
+}
+
+@media (max-width: 900px) {
+  .flexContainer {
+    flex-direction: column;
+    gap: 24px;
+    align-items: stretch;
+  }
+  .infoCard, .stepsCard {
+    max-width: 100%;
+    min-width: 0;
+    height: auto;
+    max-height: none;
+    overflow-y: visible;
+  }
+}

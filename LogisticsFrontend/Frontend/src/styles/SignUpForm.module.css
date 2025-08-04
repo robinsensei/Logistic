@@ -1,0 +1,203 @@
+
+
+.pageBackground {
+  min-height: 100vh;
+  width: 100vw;
+  background: url("../assets/BusPicture.jpg") center/cover no-repeat fixed;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+.centeredContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.signUpForm {
+  background: rgba(255, 255, 255, 0.35); 
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+  max-width: 540px;
+  width: 100%;
+  margin: 2.5rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border: 1.5px solid rgba(255,255,255,0.28);
+
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem 2rem;
+  width: 100%;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+.inputGroup label {
+  color: #0070f3;
+  font-size: 1rem;
+  font-weight: 500;
+  align-self: flex-start; 
+}
+
+.inputGroup input,
+.inputGroup select {
+  padding: 0.85rem 1.1rem;
+  border: 1.5px solid #e0e7ef;
+  border-radius: 0.6rem;
+  font-size: 1.08rem;
+  background: rgba(255,255,255,0.95);
+  color: #222;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+  display: block;
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus {
+  border: 1.5px solid #0070f3;
+  box-shadow: 0 0 0 2px #cce7ff;
+}
+
+.inputGroup img {
+  margin-top: 0.5rem;
+  max-width: 120px;
+  border-radius: 8px;
+  display: block;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.passwordWrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.passwordWrapper input {
+  flex: 1;
+}
+
+.showPasswordBtn {
+  background: none;
+  border: none;
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  padding: 0.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  justify-content: center;
+}
+
+.button {
+  padding: 0.8rem 2.2rem;
+  background: linear-gradient(135deg, #0070f3 0%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.6rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,112,243,0.08);
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #005bb5 0%, #00aaff 100%);
+}
+
+.cancelButton {
+  padding: 0.8rem 1.5rem;
+  background: #f5f7fa;
+  color: #0070f3;
+  border: 1.5px solid #e0e7ef;
+  border-radius: 0.6rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.cancelButton:hover {
+  background: #e6f0fa;
+  color: #005bb5;
+}
+
+.footerNote {
+  margin-top: 0.5rem;
+  text-align: center;
+  color: #555;
+  font-size: 1rem;
+}
+
+.link {
+  color: #0070f3;
+  text-decoration: none;
+  margin-left: 0.4rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: #005bb5;
+  text-decoration: underline;
+}
+
+.centeredContainer {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 800px) {
+  .signUpForm {
+    max-width: 98vw;
+    padding: 1.25rem 0.5rem;
+  }
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

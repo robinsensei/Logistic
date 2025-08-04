@@ -1,0 +1,86 @@
+.stepperContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.stepWrapper {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  min-height: 48px;
+}
+
+.stepIndicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 1rem;
+  position: relative;
+}
+
+.completedDot,
+.activeDot,
+.inactiveDot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  margin-bottom: 0.25rem;
+  border: 3px solid #0070f3;
+  background: #fff;
+  box-sizing: border-box;
+  transition: background 0.2s, border 0.2s;
+}
+
+.completedDot {
+  background: #0070f3;
+  border-color: #0070f3;
+}
+
+.activeDot {
+  background: #fff;
+  border-color: #0070f3;
+  box-shadow: 0 0 0 4px rgba(0,112,243,0.15);
+}
+
+.inactiveDot {
+  background: #e0e0e0;
+  border-color: #bdbdbd;
+}
+
+.completedLine,
+.inactiveLine {
+  width: 4px;
+  flex: 1 1 0;
+  min-height: 32px;
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+  border-radius: 2px;
+}
+
+.completedLine {
+  background: #0070f3;
+}
+
+.inactiveLine {
+  background: #e0e0e0;
+}
+
+.activeLabel {
+  font-weight: bold;
+  color: #0070f3;
+  font-size: 1.1rem;
+  padding-top: 2px;
+}
+
+.completedLabel {
+  color: #222;
+  opacity: 0.8;
+  padding-top: 2px;
+}
+
+.inactiveLabel {
+  color: #bdbdbd;
+  padding-top: 2px;
+}

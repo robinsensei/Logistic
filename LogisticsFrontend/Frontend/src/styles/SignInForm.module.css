@@ -1,0 +1,207 @@
+
+.pageBackground {
+  min-height: 100vh;
+  width: 100vw;
+  background: url("../assets/BusPicture.jpg") center/cover no-repeat fixed;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+
+.centeredContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.signInFormWrapper {
+  display: flex;
+  max-width: 720px;
+  margin: 3rem auto;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  min-height: 400px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.10);
+  background: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+
+.leftSide,
+.signInForm {
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  background: rgba(255,255,255,0.25);
+  border-radius: 0;
+  border: 1px solid rgba(255,255,255,0.18);
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.10);
+}
+
+
+.leftSide {
+  flex: 1.1;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2.5rem 2rem;
+  min-width: 240px;
+  max-width: 320px;
+  box-sizing: border-box;
+  background: rgba(0,112,243,0.25);
+  border-right: 1.5px solid rgba(255,255,255,0.22);
+}
+
+.leftTitle {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  line-height: 1.2;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+.leftSubtitle {
+  font-size: 1.05rem;
+  font-weight: 400;
+  opacity: 0.95;
+  line-height: 1.5;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+.signInForm {
+  flex: 1.5;
+  padding: 2.5rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: rgba(255,255,255,0.35);
+  justify-content: center;
+  border-left: 1.5px solid rgba(255,255,255,0.22);
+}
+
+.title {
+  margin-bottom: 0.5rem;
+  color: #0070f3;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  color: #222;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.inputGroup input {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #e0e7ef;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.7);
+  color: #222;
+  outline: none;
+  transition: box-shadow 0.2s, border 0.2s;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.inputGroup input:focus {
+  border: 1.5px solid #0070f3;
+  box-shadow: 0 0 0 2px #cce7ff;
+}
+
+.button {
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, #0070f3 0%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0,112,243,0.08);
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #005bb5 0%, #00aaff 100%);
+}
+
+.signupPrompt {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 1rem;
+  color: #222;
+}
+
+.signupLink {
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 0.3rem;
+}
+
+.signupLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .signInFormWrapper {
+    max-width: 98vw;
+  }
+  .leftSide {
+    padding: 2rem 1rem;
+    min-width: 160px;
+    max-width: 220px;
+  }
+  .signInForm {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .signInFormWrapper {
+    flex-direction: column;
+    min-height: unset;
+    max-width: 98vw;
+  }
+  .leftSide {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    min-width: unset;
+    max-width: unset;
+    padding: 1.5rem 1rem;
+    border-radius: 1.25rem 1.25rem 0 0;
+    border-right: none;
+    border-bottom: 1.5px solid rgba(255,255,255,0.22);
+  }
+  .signInForm {
+    padding: 1.5rem 1rem;
+    border-radius: 0 0 1.25rem 1.25rem;
+    border-left: none;
+    border-top: 1.5px solid rgba(255,255,255,0.22);
+  }
+}

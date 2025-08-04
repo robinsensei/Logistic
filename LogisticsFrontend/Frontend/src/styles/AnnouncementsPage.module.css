@@ -1,0 +1,149 @@
+.pageContainer {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden; /* Hide the overflowing content */
+}
+
+.mainTitle {
+  font-size: 2.5rem;
+  color: #22223b;
+  margin-bottom: 2rem;
+  font-family: 'Anton', sans-serif;
+  text-align: center;
+}
+
+.announcementsContainer {
+  width: 100%;
+  max-width: 1200px; /* Or your desired max width */
+  /* Add a fade effect to the sides */
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.announcementsGrid {
+  display: flex;
+  gap: 1.5rem;
+  padding-block: 1rem;
+  /* Animation for horizontal scrolling. Adjust duration as needed. */
+  animation: scroll 60s linear infinite;
+}
+
+.announcementsGrid:hover {
+  /* Pause animation on hover */
+  animation-play-state: paused;
+}
+
+.announcementCard {
+  min-width: 300px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+  flex: 0 0 auto;
+  transition: box-shadow 0.2s;
+  border-top: 5px solid #0070f3;
+  width: 350px;
+  flex-shrink: 0;
+  cursor: pointer; /* Add this */
+}
+
+.announcementCard:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cardTitle {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0070f3;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.cardDescription {
+  color: #555;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+
+    transform: translateX(-50%);
+  }
+}
+
+.carouselControls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.carouselBtn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.carouselBtn:hover {
+  background: #1565c0;
+}
+
+.announcementsCarousel {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  width: 100%;
+  position: relative;
+}
+
+.carouselTrack {
+  display: flex;
+  gap: 1.5rem;
+  animation: scrollLoop 30s linear infinite;
+}
+
+.carouselTrack.paused {
+  animation-play-state: paused;
+}
+
+@keyframes scrollLoop {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-2618px); } 
+}
+
+.dotsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #bdbdbd;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.activeDot {
+  background: #1976d2;
+}

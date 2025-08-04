@@ -1,0 +1,23 @@
+.pie-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 20px;
+  margin: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pie-card h3 {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.pie-card-content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
